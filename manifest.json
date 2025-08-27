@@ -1,0 +1,14 @@
+{
+    "name": "MCTiers UI",
+    "version": "1.0.0",
+    "description": "New UI for MCTiers Website",
+    "manifest_version": 3,
+    "content_scripts": [
+        {
+            "matches": ["https://*.mctiers.com/*", "https://mctiers.com/*", "http://*.mctiers.com/*", "http://mctiers.com/*"],
+            "css": ["CSS/responsive.css"],
+            "js": []
+        }
+    ],
+    "author": "KernelBreaker_"
+}
